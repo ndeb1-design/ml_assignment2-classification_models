@@ -88,33 +88,33 @@ Users can upload test data, select a trained model, and visualize the model perf
   <tbody>
     <tr style="border: 1px solid #444;">
       <td style="padding: 10px; border: 1px solid #444; text-align: left;">Logistic Regression</td>
-      <td style="border: 1px solid #444;">0.844</td><td style="border: 1px solid #444;">0.935</td><td style="border: 1px solid #444;">0.807</td>
-      <td style="border: 1px solid #444;">0.914</td><td style="border: 1px solid #444;">0.857</td><td style="border: 1px solid #444;">0.693</td>
+      <td style="border: 1px solid #444;">0.810</td><td style="border: 1px solid #444;">0.930</td><td style="border: 1px solid #444;">0.762</td>
+      <td style="border: 1px solid #444;">0.914</td><td style="border: 1px solid #444;">0.831</td><td style="border: 1px solid #444;">0.631</td>
     </tr>
     <tr style="border: 1px solid #444;">
       <td style="padding: 10px; border: 1px solid #444; text-align: left;">Decision Tree</td>
-      <td style="border: 1px solid #444;">0.995</td><td style="border: 1px solid #444;">0.995</td><td style="border: 1px solid #444;">1.000</td>
-      <td style="border: 1px solid #444;">0.990</td><td style="border: 1px solid #444;">0.995</td><td style="border: 1px solid #444;">0.990</td>
+      <td style="border: 1px solid #444;">0.985</td><td style="border: 1px solid #444;">0.986</td><td style="border: 1px solid #444;">1.000</td>
+      <td style="border: 1px solid #444;">0.971</td><td style="border: 1px solid #444;">0.986</td><td style="border: 1px solid #444;">0.971</td>
     </tr>
     <tr style="border: 1px solid #444;">
       <td style="padding: 10px; border: 1px solid #444; text-align: left;">kNN</td>
-      <td style="border: 1px solid #444;">0.951</td><td style="border: 1px solid #444;">0.990</td><td style="border: 1px solid #444;">0.944</td>
-      <td style="border: 1px solid #444;">0.962</td><td style="border: 1px solid #444;">0.953</td><td style="border: 1px solid #444;">0.903</td>
+      <td style="border: 1px solid #444;">0.863</td><td style="border: 1px solid #444;">0.963</td><td style="border: 1px solid #444;">0.874</td>
+      <td style="border: 1px solid #444;">0.857</td><td style="border: 1px solid #444;">0.865</td><td style="border: 1px solid #444;">0.727</td>
     </tr>
     <tr style="border: 1px solid #444;">
       <td style="padding: 10px; border: 1px solid #444; text-align: left;">Naive Bayes</td>
-      <td style="border: 1px solid #444;">0.824</td><td style="border: 1px solid #444;">0.910</td><td style="border: 1px solid #444;">0.800</td>
-      <td style="border: 1px solid #444;">0.876</td><td style="border: 1px solid #444;">0.836</td><td style="border: 1px solid #444;">0.651</td>
+      <td style="border: 1px solid #444;">0.829</td><td style="border: 1px solid #444;">0.904</td><td style="border: 1px solid #444;">0.807</td>
+      <td style="border: 1px solid #444;">0.876</td><td style="border: 1px solid #444;">0.840</td><td style="border: 1px solid #444;">0.660</td>
     </tr>
     <tr style="border: 1px solid #444;">
       <td style="padding: 10px; border: 1px solid #444; text-align: left;">Random Forest (Ensemble)</td>
-      <td style="border: 1px solid #444;">0.995</td><td style="border: 1px solid #444;">1.000</td><td style="border: 1px solid #444;">1.000</td>
-      <td style="border: 1px solid #444;">0.990</td><td style="border: 1px solid #444;">0.995</td><td style="border: 1px solid #444;">0.990</td>
+      <td style="border: 1px solid #444;">1.000</td><td style="border: 1px solid #444;">1.000</td><td style="border: 1px solid #444;">1.000</td>
+      <td style="border: 1px solid #444;">1.000</td><td style="border: 1px solid #444;">1.000</td><td style="border: 1px solid #444;">1.000</td>
     </tr>
     <tr style="border: 1px solid #444;">
       <td style="padding: 10px; border: 1px solid #444; text-align: left;">XGBoost (Ensemble)</td>
-      <td style="border: 1px solid #444;">0.995</td><td style="border: 1px solid #444;">0.997</td><td style="border: 1px solid #444;">1.000</td>
-      <td style="border: 1px solid #444;">0.990</td><td style="border: 1px solid #444;">0.995</td><td style="border: 1px solid #444;">0.990</td>
+      <td style="border: 1px solid #444;">1.000</td><td style="border: 1px solid #444;">1.000</td><td style="border: 1px solid #444;">1.000</td>
+      <td style="border: 1px solid #444;">1.000</td><td style="border: 1px solid #444;">1.000</td><td style="border: 1px solid #444;">1.000</td>
     </tr>
   </tbody>
 </table>
@@ -133,19 +133,19 @@ Users can upload test data, select a trained model, and visualize the model perf
   <tbody>
     <tr style="border: 1px solid #444;">
       <td style="padding: 10px; border: 1px solid #444; text-align: left;">Logistic Regression</td>
-      <td style="border: 1px solid #444;">Provides a strong baseline with good interpretability and stable performance on linearly separable patterns. High Recall (0.914) indicates strong detection of heart disease cases (few false negatives). Strong AUC (0.935) indicates good class separability.</td>
+      <td style="border: 1px solid #444;">Provides a strong baseline with good interpretability and stable performance on linearly separable patterns. High Recall (0.914) indicates strong detection of heart disease cases (few false negatives). Strong AUC (0.930) indicates good class separability.</td>
     </tr>
     <tr style="border: 1px solid #444;">
       <td style="padding: 10px; border: 1px solid #444; text-align: left;">Decision Tree</td>
-      <td style="border: 1px solid #444;">Captures non-linear relationships well but is prone to overfitting without proper depth control. Extremely high Precision (1.000) means no false positives. High Recall (0.990) shows very few missed cases. Very strong MCC (0.990) indicates balanced performance. Slight risk of overfitting due to near-perfect metrics.</td>
+      <td style="border: 1px solid #444;">Captures non-linear relationships well but is prone to overfitting without proper depth control. Extremely high Precision (1.000) means no false positives. High Recall (0.971) shows very few missed cases. Very strong MCC (0.971) indicates balanced performance. Slight risk of overfitting due to near-perfect metrics.</td>
     </tr>
     <tr style="border: 1px solid #444;">
       <td style="padding: 10px; border: 1px solid #444; text-align: left;">kNN</td>
-      <td style="border: 1px solid #444;">Performance is sensitive to the choice of k and feature scaling; performs well when data is normalized. Balanced Precision and Recall indicate stable performance. Good AUC (0.990) shows strong discrimination.</td>
+      <td style="border: 1px solid #444;">Performance is sensitive to the choice of k and feature scaling; performs well when data is normalized. Balanced Precision and Recall indicate stable performance. Good AUC (0.963) shows strong discrimination.</td>
     </tr>
     <tr style="border: 1px solid #444;">
       <td style="padding: 10px; border: 1px solid #444; text-align: left;">Naive Bayes</td>
-      <td style="border: 1px solid #444;">Fast and simple model; performs reasonably well despite the independence assumption among features. Good Recall (0.876) but moderate Precision. AUC (0.910) shows decent class separation.</td>
+      <td style="border: 1px solid #444;">Fast and simple model; performs reasonably well despite the independence assumption among features. Good Recall (0.876) but moderate Precision. AUC (0.904) shows decent class separation.</td>
     </tr>
     <tr style="border: 1px solid #444;">
       <td style="padding: 10px; border: 1px solid #444; text-align: left;">Random Forest (Ensemble)</td>
